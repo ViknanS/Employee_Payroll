@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GST Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>GST Calculator</h1>
+        <label>Amount:</label>
+        <input type="number" id="amount" placeholder="Enter amount"><br>
+        <label>GST (%):</label>
+        <select id="gst">
+            <option value="">Select GST %</option>
+            <option value="3">3%</option>
+            <option value="5">5%</option>
+            <option value="12">12%</option>
+            <option value="18">18%</option>
+            <option value="28">28%</option>
+        </select><br>
+        <div class="result">
+            <p>Actual Amount: <span id="actual">0.00</span></p>
+            <p>GST: <span id="gstAmt">0.00</span></p>
+            <p>Total: <span id="total">0.00</span></p>
+        </div>
+        <button id="reset">Reset</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
